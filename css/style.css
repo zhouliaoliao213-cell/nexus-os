@@ -1,0 +1,31 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #090c12;
+  color: #e6edf5;
+  font-family: Arial, sans-serif;
+}
+
+:root {
+  --bg: #090c12;
+  --panel: #111722;
+  --border: #263244;
+  --accent: #39b9ff;
+  --text: #e6edf5;
+  --muted: #8290a3;
+}
+
+h1, h2, p {
+  margin-top: 0;
+}
+
+button {
+  background: var(--panel);
+  color: var(--text);
+  border: 1px solid var(--border);
+  padding: 10px 16px;
+  border-radius: 8px;
+}
