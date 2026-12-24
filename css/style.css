@@ -229,3 +229,58 @@ body {
   padding: 25px;
   color: #e6edf5;
 }
+/* NEXUS OS FILE MANAGER */
+
+.file-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.file-toolbar button,
+.file-item button {
+  background: #142538;
+  color: #39b9ff;
+  border: 1px solid #263f58;
+  padding: 9px 13px;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.file-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.file-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 14px;
+  background: #0d121b;
+  border: 1px solid #263244;
+  border-radius: 9px;
+  color: #e6edf5;
+}
+
+.file-item > div {
+  display: flex;
+  gap: 7px;
+}
+
+.file-item span {
+  overflow-wrap: anywhere;
+}
+
+.file-item button {
+  padding: 7px 10px;
+}
+
+.window-content {
+  max-height: 65vh;
+  overflow-y: auto;
+}
